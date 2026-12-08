@@ -1,38 +1,38 @@
 {
   "version": 1,
-  "at": "2026-12-07T08:20:29Z",
+  "at": "2026-12-08T02:06:04Z",
   "outdoor": {
-    "value": 7.2,
-    "at": "2026-12-07T08:20:29Z",
+    "value": 6.7,
+    "at": "2026-12-08T02:06:04Z",
     "live": true
   },
   "zones": {
     "office": {
       "setpoint": 22,
       "lights": true,
-      "t0": "2026-12-07T08:20:29Z",
-      "temp0": 21.449,
+      "t0": "2026-12-08T02:06:04Z",
+      "temp0": 21.595,
       "alarm": "normal"
     },
     "meeting": {
       "setpoint": 22,
       "lights": false,
-      "t0": "2026-12-07T08:20:29Z",
-      "temp0": 20.826,
+      "t0": "2026-12-08T02:06:04Z",
+      "temp0": 21.006,
       "alarm": "normal"
     },
     "server": {
       "setpoint": 21,
       "lights": false,
-      "t0": "2026-12-07T08:20:29Z",
-      "temp0": 21.655,
+      "t0": "2026-12-08T02:06:04Z",
+      "temp0": 21.698,
       "alarm": "normal"
     },
     "lobby": {
       "setpoint": 21,
       "lights": true,
-      "t0": "2026-12-07T08:20:29Z",
-      "temp0": 18.213,
+      "t0": "2026-12-08T02:06:04Z",
+      "temp0": 18.619,
       "alarm": "normal"
     }
   },
