@@ -1,7 +1,7 @@
 {
   "version": 1,
   "scan": {
-    "scannedAt": "2026-11-28T20:09:49Z",
+    "scannedAt": "2026-12-10T22:52:45Z",
     "repos": [
       {
         "repo": "Recall",
@@ -17,14 +17,14 @@
         "url": "https://github.com/sabahattink/codediag",
         "stars": 2,
         "release": "v0.13.0",
-        "pushedAt": "2026-11-23T02:10:23Z",
+        "pushedAt": "2026-11-30T02:10:37Z",
         "checks": "passing",
         "archived": false
       },
       {
         "repo": "antigravity-fullstack-hq",
         "url": "https://github.com/sabahattink/antigravity-fullstack-hq",
-        "stars": 33,
+        "stars": 34,
         "release": "v1.4.0",
         "pushedAt": "2026-10-06T07:46:50Z",
         "checks": "passing",
@@ -81,6 +81,18 @@
           "repo": "sealed",
           "from": "normal",
           "to": "maintenance"
+        }
+      ]
+    },
+    {
+      "rev": 4,
+      "date": "2026-12-10",
+      "changes": [
+        {
+          "kind": "stars",
+          "repo": "antigravity-fullstack-hq",
+          "from": 33,
+          "to": 34
         }
       ]
     }
